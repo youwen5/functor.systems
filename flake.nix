@@ -1,8 +1,5 @@
 {
-  description = "divinely inspired nix template";
-
-  # TODO: Change back to nixos-unstable once it gets lean4 v4.33.1
-  inputs.nixpkgs.url = "github:jthulhu/nixpkgs/lean-update-4.32";
+  inputs.nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
 
   outputs =
     {
