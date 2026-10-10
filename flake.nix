@@ -21,7 +21,7 @@
           pname = "website";
           version = "0.1";
           src = self;
-          lakeHash = "sha256-QXfi9uPeM1Gmxle9mFoHaiLvDOWjUxxsfIbzbjwOnwA=";
+          lakeHash = "sha256-J0aWBFHZqTisVZ7aNMsH3pOl4VFaRvuWHW52s+0zUQ8=";
           postBuild = ".lake/build/bin/build-site";
           installPhase = ''
             runHook preInstall
