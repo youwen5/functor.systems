@@ -8,7 +8,7 @@ open Verso Doc ArgParse Genre.Blog Output.Html
 def emDashExpander : Elab.InlineExpander := fun stx =>
   match stx with
   | `(inline| $s:str) =>
-    ``(Verso.Doc.Inline.text $(quote (s.getString.replace "--" "&mdash;")))
+    ``(Verso.Doc.Inline.text $(quote (s.getString.replace "--" "—")))
   | _ => throwUnsupportedSyntax
 
 structure TableArgs where
