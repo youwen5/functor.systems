@@ -5,7 +5,6 @@
     {
       self,
       nixpkgs,
-      flake-utils,
     }:
     let
       systems = [
@@ -21,7 +20,7 @@
           pname = "website";
           version = "0.1";
           src = self;
-          lakeHash = "sha256-4QS2b22KZ93zYHhAlRxAN42GO/Z8S1dJfC4Zk77Ybdw=";
+          lakeHash = "sha256-tcI7WG3yVZaHkIAVCxu2v6sCM25YhZmxebrDOTdHqAQ=";
           overrideLakeDepsAttrs = _: {
             # Background maintenance can recreate .git files after fetchLakeDeps removes them.
             preBuild = ''
