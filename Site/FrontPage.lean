@@ -86,6 +86,6 @@ In general, any friends of existing members or anyone with a reasonable interest
 
 # Miscellany
 
-This website was written in Lean using the [Verso](https://verso.lean-lang.org/) static site generator.
+This website was written in Lean 4, the interactive theorem prover and programming language, using the [Verso](https://verso.lean-lang.org/) static site generator.
 
 Suggest an edit to this page on [code.functor.systems](https://code.functor.systems/functor.systems/website/src/branch/main/Site/FrontPage.lean). Note that a login is required--please request an account through the contact information above if you don't have one. Alternatively, clone the repository and send patches via email to the webmaster.
